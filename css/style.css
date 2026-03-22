@@ -678,10 +678,57 @@ footer {
 }
 
 /* --- RESPONSIVE --- */
+@media (max-width: 900px) {
+    .projects-container {
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    }
+}
+
 @media (max-width: 768px) {
-    .hero-title { font-size: 3rem; }
-    .hero-subtitle { font-size: 1.2rem; }
-    .section { padding: 100px 30px 60px; }
-    .tab-titles { flex-wrap: wrap; gap: 20px; }
-    header .header-container { flex-direction: column; gap: 15px; }
+    .hero-title { font-size: 2.8rem; }
+    .hero-subtitle { font-size: 1.1rem; }
+    
+    .section { padding: 100px 20px 40px; }
+    .section-title { font-size: 2.2rem; margin-bottom: 30px; }
+
+    /* Navigation */
+    header .header-container { flex-direction: column; gap: 10px; padding: 15px 20px; }
+    header { padding: 10px; }
+    header nav ul { flex-wrap: wrap; justify-content: center; gap: 15px; }
+    header nav a { font-size: 0.95rem; }
+    
+    /* About Tabs */
+    .tab-titles { justify-content: center; flex-wrap: wrap; gap: 10px; }
+    .tab-link { font-size: 1rem; padding-bottom: 5px; }
+
+    /* Fix grids for small screens */
+    .projects-container { grid-template-columns: 1fr; gap: 20px; }
+    .achievements-grid { grid-template-columns: 1fr; gap: 20px; }
+    .skills-grid { grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 15px;}
+    
+    /* Hero Floats */
+    .hero-visuals .floating-element { width: 40px; height: 40px; font-size: 1.2rem; }
+    
+    /* Timeline Fixes */
+    .timeline::before { left: 15px; }
+    .timeline-dot { left: 10px; width: 12px; height: 12px; }
+    .timeline-item { padding-left: 40px; margin-bottom: 30px; }
+    
+    /* Contact */
+    .contact-details-modern { flex-direction: column; gap: 15px; }
+    .contact-wrapper { padding: 40px 20px; }
+    
+    /* Disable custom cursor on mobile to prevent conflicts */
+    body, a, button { cursor: auto; }
+    .cursor-dot, .cursor-outline { display: none; }
+}
+
+@media (max-width: 480px) {
+    .hero-title { font-size: 2.2rem; }
+    header nav ul { gap: 10px; }
+    header nav a { font-size: 0.85rem; padding: 5px 8px; }
+    .section { padding: 80px 15px 30px; }
+    
+    .cta-buttons { flex-direction: column; width: 100%; align-items: stretch; }
+    .cta-button { text-align: center; }
 }
