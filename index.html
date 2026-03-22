@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deepshika Patnaik | Portfolio</title>
+    <!-- Modern Font: Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Ambient Background Blobs -->
+    <div class="ambient-blob background-blob-1"></div>
+    <div class="ambient-blob background-blob-2"></div>
+
+    <header>
+        <div class="header-container">
+            <div class="logo">Deepshika<span class="logo-dot">.</span></div>
+            <nav>
+                <ul>
+                    <li><a href="#" data-target="home">Home</a></li>
+                    <li><a href="#" data-target="about">About</a></li>
+                    <li><a href="#" data-target="achievements-section">Achievements</a></li>
+                    <li><a href="#" data-target="projects">Projects</a></li>
+                    <li><a href="#" data-target="contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero section active-section">
+        <div class="hero-content">
+            <h1 class="hero-title">Hi, I'm <br><span class="name-gradient">Deepshika Patnaik</span></h1>
+            <p class="hero-subtitle">Solving real-world problems through elegantly crafted code.</p>
+
+            <div class="social-links">
+                <a href="https://github.com/depu2006" target="_blank" aria-label="GitHub"><i
+                        class="fab fa-github"></i></a>
+                <a href="https://linkedin.com/in/deepshika-patnaik" target="_blank" aria-label="LinkedIn"><i
+                        class="fab fa-linkedin"></i></a>
+            </div>
+            <div class="cta-buttons">
+                <a href="#" data-target="about" class="cta-button primary-btn">Discover My Journey <i
+                        class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+
+        <div class="hero-visuals">
+            <div class="floating-element float-1"><i class="fas fa-code"></i></div>
+            <div class="floating-element float-2"><i class="fas fa-database"></i></div>
+            <div class="floating-element float-3"><i class="fab fa-react"></i></div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section hidden-content">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-container">
+            <div class="about-text-column">
+                <p class="about-intro">
+                    I am a Computer Science undergraduate passionate about solving real-world problems using technology.
+                    As an enthusiastic learner with a strong interest in Data Structures and Algorithms, I have
+                    experience
+                    in building practical solutions through projects and hackathons. I thrive on continuously improving
+                    my
+                    problem-solving and software development skills.
+                </p>
+
+                <div class="tab-titles">
+                    <p class="tab-link active-tab" data-tab="skills-content">Core Skills</p>
+                    <p class="tab-link" data-tab="experience-content">Experience</p>
+                    <p class="tab-link" data-tab="education-content">Education</p>
+                </div>
+
+                <!-- SKILLS CONTENT -->
+                <div class="tab-panel active-panel" id="skills-content">
+                    <div class="skills-grid">
+                        <div class="skill-category">
+                            <h4><i class="fas fa-laptop-code"></i> Languages</h4>
+                            <p>Python, C, Java, SQL</p>
+                        </div>
+                        <div class="skill-category">
+                            <h4><i class="fas fa-globe"></i> Web Tech</h4>
+                            <p>HTML, CSS, JavaScript</p>
+                        </div>
+                        <div class="skill-category">
+                            <h4><i class="fab fa-react"></i> Frameworks</h4>
+                            <p>React</p>
+                        </div>
+                        <div class="skill-category">
+                            <h4><i class="fas fa-database"></i> Databases</h4>
+                            <p>MySQL, MongoDB</p>
+                        </div>
+                        <div class="skill-category">
+                            <h4><i class="fas fa-tools"></i> Tools</h4>
+                            <p>Git, VS Code</p>
+                        </div>
+                        <div class="skill-category">
+                            <h4><i class="fas fa-brain"></i> Core CS</h4>
+                            <p>Data Structures, DBMS, OS</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EXPERIENCE CONTENT -->
+                <div class="tab-panel" id="experience-content">
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h4>AWS Virtual Internship (AI/ML)</h4>
+                                <span class="timeline-date">Apr 2025 - Jun 2025 | EduSkills & AWS</span>
+                                <p>Worked with Amazon SageMaker, AWS Lambda and AI/ML cloud services. Built machine
+                                    learning workflows using AWS infrastructure.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EDUCATION CONTENT -->
+                <div class="tab-panel" id="education-content">
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h4>B.Tech in Computer Science Engineering</h4>
+                                <span class="timeline-date">2023 - 2027 | MVSR Engineering College</span>
+                                <p>CGPA: 9.5</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h4>Intermediate (MPC)</h4>
+                                <span class="timeline-date">2021 - 2023 | Sri Chaitanya Junior Kalasala</span>
+                                <p>Score: 97.9%</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h4>SSC</h4>
+                                <span class="timeline-date">2020 | Sri Chaitanya High School</span>
+                                <p>Score: 10.0 CGPA</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Section Shapes -->
+        <div class="section-shape shape-1"></div>
+        <div class="section-shape shape-2"></div>
+        <div class="section-shape shape-3"></div>
+    </section>
+
+    <!-- ACHIEVEMENTS SECTION -->
+    <section id="achievements-section" class="section hidden-content">
+        <h2 class="section-title">Achievements</h2>
+        <div class="achievements-grid">
+            <div class="achievement-card">
+                <div class="ach-icon"><i class="fas fa-trophy"></i></div>
+                <h4>Smart India Hackathon (SIH) 2025</h4>
+                <p>National Finalist – Government of India</p>
+            </div>
+            <div class="achievement-card">
+                <div class="ach-icon"><i class="fas fa-medal"></i></div>
+                <h4>Winner – CBIT Hackathon</h4>
+                <p>Developed an AI Resume Builder taking the top prize.</p>
+            </div>
+            <div class="achievement-card">
+                <div class="ach-icon"><i class="fas fa-award"></i></div>
+                <h4>Runner – Vardhaman College Hackathon</h4>
+                <p>Awarded for building "BhoomiAI" (Multilingual Farmer Voice Assistant).</p>
+            </div>
+            <div class="achievement-card">
+                <div class="ach-icon"><i class="fas fa-certificate"></i></div>
+                <h4>UIDAI Government Hackathon</h4>
+                <p>Active participant tackling national digital identity challenges.</p>
+            </div>
+        </div>
+        <!-- Section Shapes -->
+        <div class="section-shape shape-1"></div>
+        <div class="section-shape shape-2"></div>
+        <div class="section-shape shape-3"></div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="section hidden-content">
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="projects-container">
+            <!-- Project 1 -->
+            <div class="modern-project-card">
+                <div class="project-content">
+                    <h3>CareerGenomeAI</h3>
+                    <p class="tagline">AI Career Guidance Platform (2026)</p>
+                    <p class="project-desc">AI-powered platform analyzing user skills and recommending personalized
+                        career paths and learning roadmaps.</p>
+                    <div class="project-links">
+                        <a href="https://github.com/depu2006" target="_blank" class="proj-link"><i
+                                class="fab fa-github"></i> View GitHub</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Project 2 -->
+            <div class="modern-project-card">
+                <div class="project-content">
+                    <h3>BhoomiAI</h3>
+                    <p class="tagline">Multilingual Farmer Voice Assistant (2026)</p>
+                    <p class="project-desc">Voice-enabled AI system assisting farmers using multilingual interaction.
+                        Runner up at Vardhaman Engineering College Hackathon.</p>
+                    <div class="project-links">
+                        <a href="https://bhoomi-ai-phi.vercel.app/" target="_blank" class="proj-badge live-badge" style="text-decoration:none;"><i
+                                class="fas fa-satellite-dish"></i> Live Demo</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Project 3 -->
+            <div class="modern-project-card">
+                <div class="project-content">
+                    <h3>OilWise</h3>
+                    <p class="tagline">AI Oil Adulteration Detection System (2025)</p>
+                    <p class="project-desc">Advanced food safety monitoring system capable of detecting oil adulteration
+                        computationally.</p>
+                    <div class="project-links">
+                        <a href="https://oilwise-sih-25269.vercel.app/" target="_blank" class="proj-badge live-badge" style="text-decoration:none;"><i
+                                class="fas fa-satellite-dish"></i> Live Demo</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Project 4 -->
+            <div class="modern-project-card">
+                <div class="project-content">
+                    <h3>Aadhaar Digital India Analytics</h3>
+                    <p class="tagline">Government Data Dashboard (2026)</p>
+                    <p class="project-desc">Comprehensive analytics platform built utilizing actual Government of India
+                        datasets to visualize demographic trends.</p>
+                    <div class="project-links">
+                        <a href="https://aadhar-insights.vercel.app/" target="_blank" class="proj-badge live-badge" style="text-decoration:none;"><i
+                                class="fas fa-satellite-dish"></i> Live Demo</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Project 5 -->
+            <div class="modern-project-card">
+                <div class="project-content">
+                    <h3>Sakhi AI</h3>
+                    <p class="tagline">Women Safety App</p>
+                    <p class="project-desc">Developed a comprehensive women safety application that successfully
+                        qualified as a finalist at a CBIT IEEE event.</p>
+                    <div class="project-links">
+                        <a href="https://sakhi-ai-chi.vercel.app/" target="_blank" class="proj-link"><i
+                                class="fas fa-external-link-alt"></i> View Project</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Project 6 -->
+            <div class="modern-project-card">
+                <div class="project-content">
+                    <h3>PregaCare</h3>
+                    <p class="tagline">Beginner React Web App</p>
+                    <p class="project-desc">A foundational React project built from scratch as a beginner to learn and
+                        solidify core frontend development concepts.</p>
+                    <div class="project-links">
+                        <a href="https://pregacare.vercel.app/" target="_blank" class="proj-link"><i
+                                class="fas fa-external-link-alt"></i> View Live</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Section Shapes -->
+        <div class="section-shape shape-1"></div>
+        <div class="section-shape shape-2"></div>
+        <div class="section-shape shape-3"></div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section hidden-content">
+        <div class="contact-wrapper">
+            <h2 class="section-title">Let's Connect</h2>
+            <p class="contact-subtitle">I'm always open to discussing new opportunities, creative ideas, or visions.</p>
+
+            <div class="contact-details-modern">
+                <a href="mailto:deepshikapatnaik@gmail.com" class="contact-pill">
+                    <i class="fas fa-envelope"></i> deepshikapatnaik@gmail.com
+                </a>
+                <a href="tel:+919063352788" class="contact-pill">
+                    <i class="fas fa-phone"></i> +91-9063352788
+                </a>
+            </div>
+
+            <div class="contact-socials">
+                <a href="https://github.com/depu2006" target="_blank" class="social-circle"><i
+                        class="fab fa-github"></i></a>
+                <a href="https://linkedin.com/in/deepshika-patnaik" target="_blank" class="social-circle"><i
+                        class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+        <!-- Section Shapes -->
+        <div class="section-shape shape-1"></div>
+        <div class="section-shape shape-2"></div>
+        <div class="section-shape shape-3"></div>
+    </section>
+
+
+
+    <!-- UI/UX Enhancement Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
